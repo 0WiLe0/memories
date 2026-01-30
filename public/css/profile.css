@@ -1,0 +1,325 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+:root {
+    --font-family: "PT Sans Narrow", sans-serif;
+    --second-family: "Roboto Mono", sans-serif;
+    --third-family: "Slabo 13px", sans-serif;
+}
+
+body{
+    background: #121212;
+}
+
+header{
+    height: 74px;
+    border-bottom: 1px solid #292929;
+}
+
+.container{
+    width: 1732px;
+    margin: 0 auto;
+}
+
+.header_block{
+    width: 100%;
+    height: 74px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 35px;
+    color: #fff;
+}
+.right_block{
+    display: flex;
+    align-items: center;
+}
+.profile{
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+}
+.avatar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+    background-color:  #d9d9d9;
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 20px;
+    color: #292929;
+}
+.nickname{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 20px;
+    color: #fff;
+    margin-left: 11px;
+}
+
+
+h1 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 48px;
+    color: #fff;
+    margin-top: 71px;
+    margin-bottom: 5px;
+}
+
+h2{
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 23px;
+    color: #fff;
+    margin-bottom: 32px;
+}
+
+.swap_record{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid #4c4949;
+    border-radius: 5px;
+    width: 387px;
+    height: 36px;
+    background: #2b2b2b;
+    margin-bottom: 32px;
+}
+.all_memories, .record_memories{
+    font-family: var(--second-family);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 188px;
+    height: 30px;
+    font-weight: 700;
+    font-size: 15px;
+    color: #fff;
+}
+
+.active_swap{
+    border-radius: 5px;
+    background: #121212;
+}
+
+.profile_info__block{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #2f2f2f;
+    border-radius: 18px;
+    width: 1731px;
+    height: 412px;
+    background: #171717;
+    margin-bottom: 55px;
+}
+
+.profile_info__block .avatar{
+    width: 178px;
+    height: 178px;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 48px;
+    color: #171717;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info_nickname{
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 42px;
+    color: #fff;
+}
+
+.info_email{
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 22px;
+    color: #727272;
+}
+
+.statistic_block{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #2f2f2f;
+    border-radius: 18px;
+    width: 1731px;
+    height: 412px;
+    background: #171717;
+    margin-bottom: 55px;
+}
+
+.title_statistic{
+    width: 95%;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 50px;
+    color: #fff;
+    margin-top: 33px;
+    margin-bottom: 26px;
+}
+
+.statistic__blocks{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.all_memories__block, .block_memories__block, .accuses_memories__block{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    width: 504px;
+    height: 231px;
+    background: #232224;
+}
+
+.all_count_memories, .block_count_memories, .accuses_count_memories{
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 44px;
+    color: #fff;
+}
+
+.all_memories__block span, .block_memories__block span, .accuses_memories__block span{
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 22px;
+    color: #fff;
+}
+
+.account_block{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #2f2f2f;
+    border-radius: 18px;
+    width: 1731px;
+    height: 278px;
+    background: #171717;
+    margin-bottom: 118px;
+}
+
+.status_block{
+    width: 95%;
+    display: flex;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 28px;
+    color: #8f8f8f;
+    margin-bottom: 23px;
+}
+
+.status{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    width: 151px;
+    height: 43px;
+    background: #7c3bed;
+    color: #fff;
+    margin-left: 14px;
+}
+
+#logout{
+    border-radius: 9px;
+    width: 1658px;
+    height: 65px;
+    background: #d31212;
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 28px;
+    color: #fff;
+    border:none;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    color: #fff;
+    background: #1b1b1c;
+    height: 71px;
+}
+
+
+/* табы сверху */
+.swap_record div {
+    cursor: pointer;
+}
+
+/* фильтр типов записей */
+.swap_type_records {
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    padding: 6px;
+    background: #1c1c1c;
+    margin-bottom: 24px;
+    width: fit-content;
+}
+
+.swap_type_records > div {
+    cursor: pointer;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-family: var(--second-family);
+    font-weight: 600;
+    font-size: 14px;
+    color: #bfbfbf;
+}
+
+.active_records_swap {
+    background: #2b2b2b;
+    color: #ffffff;
+}
+
+li{
+    list-style: none;
+}
+
+.menu{
+    display: flex;
+    color: #fff;
+}
+.memories-menu{
+    font-size: 18px;
+    font-family: var(--second-family);
+    color: #fff;
+    margin-right: 15px;
+}
+.record-menu{
+    font-size: 18px;
+    font-family: var(--second-family);
+    color: #fff;
+}
+
